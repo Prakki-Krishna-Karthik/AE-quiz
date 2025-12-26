@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AE Quiz | AIR / Prasar Bharati</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="app">
+    <header>
+      <h1>AE Quiz</h1>
+      <p>All India Radio · Prasar Bharati</p>
+    </header>
+
+    <div class="quiz-card">
+      <div class="top-bar">
+        <span id="progress">Question 1 / 50</span>
+        <span id="timer">⏱ 00:00</span>
+      </div>
+
+      <h2 id="question">Loading...</h2>
+
+      <div id="options" class="options"></div>
+
+      <input
+        type="text"
+        id="numericalInput"
+        placeholder="Enter your answer"
+      />
+
+      <button id="nextBtn">Next</button>
+    </div>
+
+    <div id="result" class="result hidden">
+      <h2>Quiz Completed 🎯</h2>
+      <p id="scoreText"></p>
+      <button onclick="location.reload()">Restart Quiz</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,389 @@
+[
+
+
+  {
+    "id": 1,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In AIR studios, the standard line level used throughout the audio chain is:",
+    "options": ["0 dBu", "+4 dBu", "-20 dBu", "-10 dBV"],
+    "correct": 1
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The relationship between analogue and digital reference level in AIR studios is:",
+    "options": ["0 dBFS = 0 dBu", "-20 dBFS = +4 dBu", "-10 dBFS = +4 dBu", "-20 dBFS = 0 dBu"],
+    "correct": 1
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which microphone typically provides an output level of around –70 dBu?",
+    "options": ["Condenser", "Ribbon", "Dynamic", "Crystal"],
+    "correct": 2
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Reverberation time is defined as decay of sound by:",
+    "options": ["30 dB", "40 dB", "50 dB", "60 dB"],
+    "correct": 3
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which studio requires the lowest reverberation time?",
+    "options": ["Music studio", "Drama studio", "Talk studio", "Announcer booth"],
+    "correct": 3
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "AES/EBU digital audio standard is officially known as:",
+    "options": ["AES1", "AES2", "AES3", "AES11"],
+    "correct": 2
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Characteristic impedance of AES/EBU digital audio cable is:",
+    "options": ["50 Ω", "75 Ω", "110 Ω", "600 Ω"],
+    "correct": 2
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which absorber is most effective at low frequencies?",
+    "options": ["Porous", "Fibrous", "Panel", "Curtain"],
+    "correct": 2
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Speaker used for high frequencies is:",
+    "options": ["Woofer", "Squawker", "Tweeter", "Subwoofer"],
+    "correct": 2
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Noise Criterion curve followed in AIR studios is:",
+    "options": ["NC-10", "NC-15", "NC-20", "NC-30"],
+    "correct": 2
+  },
+
+  {
+    "id": 11,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A signal at –20 dBFS equals +4 dBu. If level increases by 12 dB, analog level becomes:",
+    "options": ["+8 dBu", "+12 dBu", "+16 dBu", "+24 dBu"],
+    "correct": 2
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Doubling total absorption in a studio causes RT to:",
+    "options": ["Double", "Halve", "Remain same", "Increase slightly"],
+    "correct": 1
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Loss of speech intelligibility mainly occurs due to:",
+    "options": ["Low RT at LF", "High RT at MF", "High RT at HF", "Flat RT"],
+    "correct": 1
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Balanced audio cables reject noise mainly due to:",
+    "options": ["Shielding", "Impedance", "Common-mode rejection", "Twisting"],
+    "correct": 2
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Echo becomes audible when delay exceeds:",
+    "options": ["10 ms", "25 ms", "50 ms", "100 ms"],
+    "correct": 2
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Dynamic range of 16-bit PCM audio is approximately:",
+    "options": ["72 dB", "84 dB", "96 dB", "108 dB"],
+    "correct": 2
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Clock jitter in digital audio mainly affects:",
+    "options": ["Amplitude", "Phase noise", "Bit depth", "Crosstalk"],
+    "correct": 1
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "6 dB increase in voltage corresponds to voltage ratio of:",
+    "options": ["1.41", "2", "3", "4"],
+    "correct": 1
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two equal sound waves 180° out of phase produce:",
+    "options": ["Doubling", "Cancellation", "-3 dB", "-6 dB"],
+    "correct": 1
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Sampling frequency mainly determines:",
+    "options": ["Dynamic range", "Quantization noise", "Frequency response", "Distortion"],
+    "correct": 2
+  },
+
+  {
+    "id": 21,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Nyquist frequency is equal to:",
+    "options": ["Sampling frequency", "Half sampling frequency", "Twice bandwidth", "Signal frequency"],
+    "correct": 1
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Structure-borne noise is mainly caused by:",
+    "options": ["Traffic", "Airflow", "Footfall", "Conversation"],
+    "correct": 2
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Purpose of sound lock in studios is to:",
+    "options": ["Ventilation", "Fire safety", "Reduce leakage", "Lighting"],
+    "correct": 2
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Bass reflex enclosure works by:",
+    "options": ["Absorbing rear wave", "Blocking rear wave", "Phase inversion", "Damping resonance"],
+    "correct": 2
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Impedance mismatch between amplifier and speaker causes:",
+    "options": ["More power", "Less distortion", "Power loss", "Better response"],
+    "correct": 2
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Monitoring speakers in studios should have:",
+    "options": ["Bass boost", "Treble boost", "Flat response", "Narrow band"],
+    "correct": 2
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Transmission loss of studio walls depends mainly on:",
+    "options": ["Thickness", "Material mass", "Surface finish", "Paint"],
+    "correct": 1
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Patch cords are used in studios mainly for:",
+    "options": ["Amplification", "Routing", "Impedance matching", "Noise reduction"],
+    "correct": 1
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "RT of drama studio is approximately:",
+    "options": ["Same as talk", "Same as music", "Average of talk and music", "Zero"],
+    "correct": 2
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Bit depth in digital audio mainly controls:",
+    "options": ["Bandwidth", "Dynamic range", "Aliasing", "Phase"],
+    "correct": 1
+  },
+
+
+
+  {
+    "id": 31,
+    "type": "numerical",
+    "difficulty": "medium",
+    "question": "Calculate sound level for pressure 0.002 dyne/cm². Reference = 0.0002 dyne/cm².",
+    "answer": "20 dB"
+  },
+  {
+    "id": 32,
+    "type": "numerical",
+    "difficulty": "medium",
+    "question": "A condenser mic gives –40 dBu. Console needs +4 dBu. Find gain.",
+    "answer": "44 dB"
+  },
+  {
+    "id": 33,
+    "type": "numerical",
+    "difficulty": "medium",
+    "question": "Find wavelength of 250 Hz sound. Speed = 330 m/s.",
+    "answer": "1.32 m"
+  },
+  {
+    "id": 34,
+    "type": "numerical",
+    "difficulty": "medium",
+    "question": "Find dynamic range of 16-bit PCM.",
+    "answer": "96 dB"
+  },
+  {
+    "id": 35,
+    "type": "numerical",
+    "difficulty": "medium",
+    "question": "Two 8 Ω speakers in parallel. Find equivalent impedance.",
+    "answer": "4 Ω"
+  },
+  {
+    "id": 36,
+    "type": "numerical",
+    "difficulty": "medium",
+    "question": "Find wavelength of 100 Hz sound. Speed = 330 m/s.",
+    "answer": "3.3 m"
+  },
+  {
+    "id": 37,
+    "type": "numerical",
+    "difficulty": "medium",
+    "question": "If power increases from 10 W to 100 W, find dB increase.",
+    "answer": "10 dB"
+  },
+  {
+    "id": 38,
+    "type": "numerical",
+    "difficulty": "medium",
+    "question": "Find bit rate of mono audio: 44.1 kHz, 16-bit.",
+    "answer": "705.6 kbps"
+  },
+  {
+    "id": 39,
+    "type": "numerical",
+    "difficulty": "hard",
+    "question": "An amplifier delivers +14 dBu to 600 Ω. Find RMS voltage.",
+    "answer": "3.88 V"
+  },
+  {
+    "id": 40,
+    "type": "numerical",
+    "difficulty": "hard",
+    "question": "Calculate bit rate for stereo audio: 44.1 kHz, 16-bit.",
+    "answer": "1.411 Mbps"
+  },
+  {
+    "id": 41,
+    "type": "numerical",
+    "difficulty": "hard",
+    "question": "Echo delay is 0.2 s. Find reflector distance. Speed = 330 m/s.",
+    "answer": "33 m"
+  },
+  {
+    "id": 42,
+    "type": "numerical",
+    "difficulty": "hard",
+    "question": "Voltage gain of 6 dB corresponds to voltage ratio:",
+    "answer": "2"
+  },
+  {
+    "id": 43,
+    "type": "numerical",
+    "difficulty": "hard",
+    "question": "Find Nyquist rate for signal bandwidth of 15 kHz.",
+    "answer": "30 kHz"
+  },
+  {
+    "id": 44,
+    "type": "numerical",
+    "difficulty": "hard",
+    "question": "Find alias frequency of 18 kHz signal sampled at 32 kHz.",
+    "answer": "14 kHz"
+  },
+  {
+    "id": 45,
+    "type": "numerical",
+    "difficulty": "hard",
+    "question": "Four 8 Ω speakers arranged as two series pairs in parallel. Find equivalent impedance.",
+    "answer": "8 Ω"
+  },
+  {
+    "id": 46,
+    "type": "numerical",
+    "difficulty": "hard",
+    "question": "Calculate RMS voltage for 0 dBu.",
+    "answer": "0.775 V"
+  },
+  {
+    "id": 47,
+    "type": "numerical",
+    "difficulty": "hard",
+    "question": "Find storage required for 10 min mono audio at 48 kHz, 16-bit.",
+    "answer": "57.6 MB"
+  },
+  {
+    "id": 48,
+    "type": "numerical",
+    "difficulty": "hard",
+    "question": "If sound intensity increases by factor of 4, find dB increase.",
+    "answer": "6 dB"
+  },
+  {
+    "id": 49,
+    "type": "numerical",
+    "difficulty": "hard",
+    "question": "Calculate frequency of sound with wavelength 0.66 m. Speed = 330 m/s.",
+    "answer": "500 Hz"
+  },
+  {
+    "id": 50,
+    "type": "numerical",
+    "difficulty": "hard",
+    "question": "If RT is reduced from 0.8 s to 0.4 s, absorption change is:",
+    "answer": "Doubled"
+  }
+]
